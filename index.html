@@ -51,7 +51,7 @@
             firebase.auth().signInWithEmailAndPassword(email, password)
             .then((userCredential) => {
                 // आपकी UID यहाँ लॉक है
-                if(userCredential.user.uid === 'GV2pjlcVrZdXEBOwtSxXWpCzO6D3') {
+                if(userCredential.user.uid === 'gV2pjlcVrZdXEBOwtSxXWpCzO6D3') {
                     document.getElementById("loginSection").style.display = "none";
                     document.getElementById("adminSection").style.display = "block";
                 } else { alert("UID Match Failed!"); }
